@@ -1,0 +1,22 @@
+# Set the workspace with `databricks auth login` or a CLI profile.
+bundle:
+  name: rag-wiki-lakehouse
+
+resources:
+  jobs:
+    knowledge_pipeline:
+      name: knowledge-pipeline
+      # No cluster settings: the notebook runs on serverless compute.
+      tasks:
+        - task_key: build_and_evaluate
+          notebook_task:
+            notebook_path: ./notebooks/run_on_databricks.py
+            base_parameters:
+              catalog: workspace
+              schema: support_kb
+              answer_model: ""
+
+targets:
+  dev:
+    mode: development
+    default: true
