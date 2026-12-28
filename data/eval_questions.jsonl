@@ -1,0 +1,20 @@
+{"question_id": "q01", "question": "Our payment terminal won't pair with the till", "expected_doc_id": "POS-001"}
+{"question_id": "q02", "question": "The internet is down, can we still sell?", "expected_doc_id": "POS-002"}
+{"question_id": "q03", "question": "How long does a customer wait to get money back on their card?", "expected_doc_id": "POS-003"}
+{"question_id": "q04", "question": "The drawer total does not match at closing, what now?", "expected_doc_id": "POS-004"}
+{"question_id": "q05", "question": "Bills are coming out empty from the printer", "expected_doc_id": "POS-005"}
+{"question_id": "q06", "question": "Some crates arrived broken, who do I tell?", "expected_doc_id": "INV-001"}
+{"question_id": "q07", "question": "System says 40 cups but I only count 25", "expected_doc_id": "INV-002"}
+{"question_id": "q08", "question": "The milk was left out of the fridge, is it safe?", "expected_doc_id": "INV-003"}
+{"question_id": "q09", "question": "How do I get warned before we run out of something?", "expected_doc_id": "INV-004"}
+{"question_id": "q10", "question": "Zomato orders are not showing on the till", "expected_doc_id": "DEL-001"}
+{"question_id": "q11", "question": "How do I hide a sold out sandwich from delivery apps?", "expected_doc_id": "DEL-002"}
+{"question_id": "q12", "question": "The driver has not picked up the order yet", "expected_doc_id": "DEL-003"}
+{"question_id": "q13", "question": "Can I trade my Saturday shift with a colleague?", "expected_doc_id": "HR-001"}
+{"question_id": "q14", "question": "I am ill and cannot come in today", "expected_doc_id": "HR-002"}
+{"question_id": "q15", "question": "A barista is locked out of their account", "expected_doc_id": "HR-003"}
+{"question_id": "q16", "question": "How should I clean the coffee machine at night?", "expected_doc_id": "EQP-001"}
+{"question_id": "q17", "question": "Coffee machine pressure is too low", "expected_doc_id": "EQP-002"}
+{"question_id": "q18", "question": "The refrigerator alarm is beeping", "expected_doc_id": "EQP-003"}
+{"question_id": "q19", "question": "Who can approve a refund of 900 rupees?", "expected_doc_id": "POS-003"}
+{"question_id": "q20", "question": "What temperature should milk be kept at?", "expected_doc_id": "INV-003"}
